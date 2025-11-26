@@ -1,16 +1,38 @@
 # Gemini Brand Checker Backend
 
-A Node.js/Express backend application that uses Google's Generative AI (Gemini) to analyze and check brand-related information.
+A Node.js/Express backend application that uses **Google Gemini AI** to analyze content and detect brand mentions with text similarity logic (exact and fuzzy matching).
 
-## Features
+---
 
-- **Brand Analysis**: Utilize Google Gemini AI to check and analyze brand information
-- **Rate Limiting**: Built-in rate limiting to prevent abuse
-- **Security**: Helmet integration for HTTP header security
-- **CORS Support**: Cross-origin resource sharing enabled
-- **Request Logging**: Morgan middleware for HTTP request logging
-- **CSV Export**: CSV stringification support for data export
-- **Real-time Development**: Nodemon for auto-reload during development
+## 🚀 Features
+
+- **Brand Analysis using Google Gemini AI**
+  - Fixed Model: `gemini-2.0-flash-lite`
+  - Fixed Temperature: `0.2`
+  - Max Output Tokens: `400`
+- **Brand Mention Detection**
+  - Exact and approximate match using Dice similarity algorithm
+- **Secure & Scalable Backend**
+  - Helmet for HTTP header security
+  - CORS for cross-origin access
+  - Express-rate-limit for abuse prevention
+- **Logging & Utilities**
+  - Morgan for request logging
+  - CSV export support
+
+---
+
+## 📌 Fixed Gemini Model Configuration
+
+| Config Key        | Value                  |
+|-------------------|-------------------------|
+| Model Name        | `gemini-2.0-flash-lite` |
+| Temperature       | `0.2`                   |
+| Max Output Tokens | `400`                   |
+
+These values are **hardcoded and fixed** inside the application for consistent AI response behavior.  
+They **cannot be modified via API input**.
+
 
 ## Prerequisites
 
@@ -101,11 +123,3 @@ The application includes:
 - Rate limiting for endpoint protection
 - CORS configuration for controlled cross-origin requests
 - Environment variable management for sensitive data
-
-## License
-
-ISC
-
-## Author
-
-Balaji798
